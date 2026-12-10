@@ -1,11 +1,56 @@
 {
   "metadata": {
-    "last_update": "2026-10-28T09:21:19.852870",
-    "last_check": "2026-12-09T15:59:18.296354",
-    "count": 1605,
-    "items_added": 0,
-    "new_items": [],
-    "items_version": "2026-10-28T03:52:09"
+    "last_update": "2026-12-10T17:46:38.596348",
+    "last_check": "2026-12-10T17:46:38.596348",
+    "count": 1649,
+    "items_added": 44,
+    "new_items": [
+      "Arcane Barricade",
+      "Arcane Excision",
+      "Arcane Glacier",
+      "Arcane Investment",
+      "Arcane Rapport",
+      "Arcane Thermodynamic",
+      "Arcane Transposition",
+      "Blazing Glory",
+      "Caustic Ammo Chain",
+      "Caustic Edge",
+      "Caustic Furor",
+      "Caustic Ravage",
+      "Caustic Reach",
+      "Caustic Scope",
+      "Caustic Trigger",
+      "Crack Shot",
+      "Death Sender",
+      "Detonation Injector",
+      "Elemental Focus",
+      "Essence Siphon",
+      "Evasive Recovery",
+      "Exploitation",
+      "Final Mercy",
+      "Focus Fire",
+      "Magus Phase",
+      "Melee Scourge",
+      "Overkill",
+      "Point Attraction",
+      "Primary Darkshot",
+      "Rakhali's Charge",
+      "Redline Barrage",
+      "Regenerating Vitality",
+      "Secondary Dauntless",
+      "Secondary Targe",
+      "Sensate Barrel",
+      "Sensate Claws",
+      "Sensate Edge",
+      "Sensate Rounds",
+      "Sensate Shell",
+      "Sensate Shot",
+      "Sensate Strike",
+      "Sentient Training",
+      "Shotgun Chipflip",
+      "Undying Rampage"
+    ],
+    "items_version": "2026-12-09T18:23:29"
   },
   "items": {
     "creeping_bullseye": {
@@ -41219,6 +41264,1104 @@
       "thumb": "items/images/en/thumbs/zid-an-osbok.bea2033c8ac9089bcff1ea005cdff694.128x128.webp",
       "description": "Void Sling strips ▐▒▒▒▌% of enemy Overguard.\nWhen Overguard is stripped: +▐▒▒▒▌x Amp Critical Damage for ▐▒▒▒▌s.",
       "wiki_link": "https://wiki.warframe.com/w/Zid-An_Osbok"
+    },
+    "secondary_dauntless": {
+      "url_name": "secondary_dauntless",
+      "names": {
+        "en": "Secondary Dauntless",
+        "fr": "Intrépide Secondaire",
+        "de": "Arkana: Sekundäre Kühnheit",
+        "es": "Intrépido Secundario",
+        "it": "Secondary Dauntless",
+        "pt": "Destemor (Armas Secundárias)",
+        "ru": "Secondary Dauntless",
+        "uk": "Допоміжна Безстрашність",
+        "pl": "Nieustraszenie Broni Bocznej",
+        "zh-hans": "次要·英勇",
+        "zh-hant": "次要無畏",
+        "ko": "Secondary Dauntless"
+      },
+      "tags": [
+        "rare",
+        "arcane_enhancement"
+      ],
+      "thumb": "items/images/en/thumbs/secondary_dauntless.4d310f5a2c7c1a22af486f1ad06d340e.128x128.webp",
+      "description": "Consume 18 Overguard per hit to increase weapon's base damage by 200% of consumed Overguard.",
+      "wiki_link": "https://wiki.warframe.com/w/Secondary"
+    },
+    "shotgun_chipflip": {
+      "url_name": "shotgun_chipflip",
+      "names": {
+        "en": "Shotgun Chipflip",
+        "fr": "Shotgun Chipflip",
+        "de": "Arkana: Schrotflinten Chipschnipp",
+        "es": "Shotgun Chipflip",
+        "it": "Shotgun Chipflip",
+        "pt": "Escopeta Cara Ou Coroa",
+        "ru": "Shotgun Chipflip",
+        "uk": "Рушничне Підкидання",
+        "pl": "Rzut Monetą Strzelby",
+        "zh-hans": "霰弹枪逆转",
+        "zh-hant": "霰彈槍擲籌碼",
+        "ko": "샷건 칩플립"
+      },
+      "tags": [
+        "rare",
+        "arcane_enhancement"
+      ],
+      "thumb": "items/images/en/thumbs/shotgun_chipflip.b5655eb4fac975c70d4c715b84cec799.128x128.webp",
+      "description": "Weak Point hits with 3 pellets: +200% Non-Weak Point Status Chance for 4s.\nNon-Weak Point hits with 3 pellets: +200% Weak Point Damage for 4s",
+      "wiki_link": "https://wiki.warframe.com/w/Shotgun"
+    },
+    "melee_scourge": {
+      "url_name": "melee_scourge",
+      "names": {
+        "en": "Melee Scourge",
+        "fr": "Fléau De Mêlée",
+        "de": "Nahkampf: Geißel",
+        "es": "Melee Scourge",
+        "it": "Melee Scourge",
+        "pt": "Maldição Corpo A Corpo",
+        "ru": "Melee Scourge",
+        "uk": "Рукопашна Напасть",
+        "pl": "Plaga Broni Białej",
+        "zh-hans": "近战·灾祸",
+        "zh-hant": "近戰天譴",
+        "ko": "Melee Scourge"
+      },
+      "tags": [
+        "rare",
+        "arcane_enhancement"
+      ],
+      "thumb": "items/images/en/thumbs/melee_scourge.4cd9f5b47dc2664ce7fbfc09a6d215a9.128x128.webp",
+      "description": "On Melee Hit: 15% chance to apply 7 random Status Effects as long as Combo Count is less than 5x",
+      "wiki_link": "https://wiki.warframe.com/w/Melee"
+    },
+    "arcane_transposition": {
+      "url_name": "arcane_transposition",
+      "names": {
+        "en": "Arcane Transposition",
+        "fr": "Arcane Transposition",
+        "de": "Arkana: Transposition",
+        "es": "Transposición Arcana",
+        "it": "Arcane Transposition",
+        "pt": "Transposição Arcana",
+        "ru": "Arcane Transposition",
+        "uk": "Містична Транспозиція",
+        "pl": "Arkanum Transpozycji",
+        "zh-hans": "赋能·移位",
+        "zh-hant": "調換賦能",
+        "ko": "Arcane Transposition"
+      },
+      "tags": [
+        "rare",
+        "arcane_enhancement"
+      ],
+      "thumb": "items/images/en/thumbs/arcane_transposition.9cc8a32ff8901adce1d6d4585cc89c7c.128x128.webp",
+      "description": "When Health is Above 1000: Convert Health into Energy at a rate of 6/s.\n+1 Arcane Revive\n+1 Arcane Revive",
+      "wiki_link": "https://wiki.warframe.com/w/Arcane"
+    },
+    "arcane_excision": {
+      "url_name": "arcane_excision",
+      "names": {
+        "en": "Arcane Excision",
+        "fr": "Arcane Excision",
+        "de": "Arkana: Exzision",
+        "es": "Escisión Arcana",
+        "it": "Arcane Excision",
+        "pt": "Excisão Arcana",
+        "ru": "Arcane Excision",
+        "uk": "Містичне Нарізання",
+        "pl": "Arkanum Wycięcia",
+        "zh-hans": "赋能·剔除",
+        "zh-hant": "切除賦能",
+        "ko": "Arcane Excision"
+      },
+      "tags": [
+        "rare",
+        "arcane_enhancement"
+      ],
+      "thumb": "items/images/en/thumbs/arcane_excision.3b8b83680066472127d8b90da99dc5a4.128x128.webp",
+      "description": "On Ability Slash Damage: Gain +12% Health Regeneration/s for 6s.\n+1 Arcane Revive\n+1 Arcane Revive",
+      "wiki_link": "https://wiki.warframe.com/w/Arcane"
+    },
+    "arcane_glacier": {
+      "url_name": "arcane_glacier",
+      "names": {
+        "en": "Arcane Glacier",
+        "fr": "Arcane Glacier",
+        "de": "Arkana: Gletscher",
+        "es": "Arcane Glacier",
+        "it": "Arcane Glacier",
+        "pt": "Glaciar Arcano",
+        "ru": "Arcane Glacier",
+        "uk": "Містичне Вимороження",
+        "pl": "Arkanum Lodowca",
+        "zh-hans": "赋能·冰川",
+        "zh-hant": "冰川賦能",
+        "ko": "Arcane Glacier"
+      },
+      "tags": [
+        "rare",
+        "arcane_enhancement"
+      ],
+      "thumb": "items/images/en/thumbs/arcane_glacier.d42895543c9cd799204a9767014da9db.128x128.webp",
+      "description": "On Ability Cold Status:\n+60% Ability Damage on targets affected by Cold Status. for 7s\n+1 Arcane Revive\n+1 Arcane Revive",
+      "wiki_link": "https://wiki.warframe.com/w/Arcane"
+    },
+    "arcane_rapport": {
+      "url_name": "arcane_rapport",
+      "names": {
+        "en": "Arcane Rapport",
+        "fr": "Arcane Rapport",
+        "de": "Arkana: Rapport",
+        "es": "Comprensión Arcana",
+        "it": "Arcane Rapport",
+        "pt": "Elo Arcano",
+        "ru": "Arcane Rapport",
+        "uk": "Містичне Порозуміння",
+        "pl": "Arkanum Porozumienia",
+        "zh-hans": "赋能·亲善",
+        "zh-hant": "默契賦能",
+        "ko": "Arcane Rapport"
+      },
+      "tags": [
+        "rare",
+        "arcane_enhancement"
+      ],
+      "thumb": "items/images/en/thumbs/arcane_rapport.133f1bcf856dedee98621e1da56c8ea1.128x128.webp",
+      "description": "On Ability Blast Damage: Companion Weapon damage increased by 300% for 5s.\n+1 Arcane Revive\n+1 Arcane Revive",
+      "wiki_link": "https://wiki.warframe.com/w/Arcane"
+    },
+    "primary_darkshot": {
+      "url_name": "primary_darkshot",
+      "names": {
+        "en": "Primary Darkshot",
+        "fr": "Tir Sombre Principal",
+        "de": "Arkana: Primärer Dunkelschuss",
+        "es": "Primary Darkshot",
+        "it": "Primary Darkshot",
+        "pt": "Disparo Das Trevas Primário",
+        "ru": "Primary Darkshot",
+        "uk": "Основний Сліпий Постріл",
+        "pl": "Strzał W Ciemno Broni Głównej",
+        "zh-hans": "主要·影击",
+        "zh-hant": "主要暗射",
+        "ko": "Primary Darkshot"
+      },
+      "tags": [
+        "rare",
+        "arcane_enhancement"
+      ],
+      "thumb": "items/images/en/thumbs/primary_darkshot.2c374fa94831e3b84edc909ba17d48bd.128x128.webp",
+      "description": "On Player Invisible upon damaging Overguard: +300% Critical Chance for 24 seconds.",
+      "wiki_link": "https://wiki.warframe.com/w/Primary"
+    },
+    "arcane_barricade": {
+      "url_name": "arcane_barricade",
+      "names": {
+        "en": "Arcane Barricade",
+        "fr": "Arcane Barricade",
+        "de": "Arkana: Barrikade",
+        "es": "Barricada Arcana",
+        "it": "Arcane Barricade",
+        "pt": "Barricada Arcana",
+        "ru": "Arcane Barricade",
+        "uk": "Містична Барикада",
+        "pl": "Arkanum Barykady",
+        "zh-hans": "赋能·屏障",
+        "zh-hant": "障礙賦能",
+        "ko": "Arcane Barricade"
+      },
+      "tags": [
+        "rare",
+        "arcane_enhancement"
+      ],
+      "thumb": "items/images/en/thumbs/arcane_barricade.225439729c583e7585ee8c10e30738c8.128x128.webp",
+      "description": "While Exalted Weapon is equipped: Set Damage Reduction to 70%. Ignores other sources of Damage Reduction.\n+1 Arcane Revive\n+1 Arcane Revive",
+      "wiki_link": "https://wiki.warframe.com/w/Arcane"
+    },
+    "arcane_investment": {
+      "url_name": "arcane_investment",
+      "names": {
+        "en": "Arcane Investment",
+        "fr": "Arcane Investissement",
+        "de": "Arkana: Investition",
+        "es": "Inversión Arcana",
+        "it": "Arcane Investment",
+        "pt": "Investimento Arcano",
+        "ru": "Arcane Investment",
+        "uk": "Містичне Залучення",
+        "pl": "Arkanum Inwestycji",
+        "zh-hans": "赋能·积蓄",
+        "zh-hant": "投資賦能",
+        "ko": "Arcane Investment"
+      },
+      "tags": [
+        "rare",
+        "arcane_enhancement"
+      ],
+      "thumb": "items/images/en/thumbs/arcane_investment.5c83d5445caf4cb1c08a6dc4d041a85e.128x128.webp",
+      "description": "On Energy Pickup: increases max Energy by 12, max 600.\n+1 Arcane Revive\n+1 Arcane Revive",
+      "wiki_link": "https://wiki.warframe.com/w/Arcane"
+    },
+    "arcane_thermodynamic": {
+      "url_name": "arcane_thermodynamic",
+      "names": {
+        "en": "Arcane Thermodynamic",
+        "fr": "Arcane Thermodynamique",
+        "de": "Arkana: Thermodynamik",
+        "es": "Arcane Thermodynamic",
+        "it": "Arcane Thermodynamic",
+        "pt": "Termodinâmica Arcana",
+        "ru": "Arcane Thermodynamic",
+        "uk": "Містична Термодинаміка",
+        "pl": "Arkanum Aerodynamiki",
+        "zh-hans": "赋能·热学",
+        "zh-hant": "熱力學賦能",
+        "ko": "Arcane Thermodynamic"
+      },
+      "tags": [
+        "rare",
+        "arcane_enhancement"
+      ],
+      "thumb": "items/images/en/thumbs/arcane_thermodynamic.fee5ae4c83c5147055f21e8168a66429.128x128.webp",
+      "description": "On Energy Pickup:\n+24% Weapon Cold Damage. Stacks up to 10x. for 20s\nOn Health Pickup:\n+24% Weapon Heat Damage. Stacks up to 10x. for 20s\n+1 Arcane Revive",
+      "wiki_link": "https://wiki.warframe.com/w/Arcane"
+    },
+    "magus_phase": {
+      "url_name": "magus_phase",
+      "names": {
+        "en": "Magus Phase",
+        "fr": "Magus Phase",
+        "de": "Magus: Phase",
+        "es": "Fase Del Mago",
+        "it": "Magus Phase",
+        "pt": "Fase Do Mago",
+        "ru": "Magus Phase",
+        "uk": "Маґус «Фазовість»",
+        "pl": "Magus Fazy",
+        "zh-hans": "魔导·相位",
+        "zh-hant": "魔導相位",
+        "ko": "Magus Phase"
+      },
+      "tags": [
+        "rare",
+        "arcane_enhancement"
+      ],
+      "thumb": "items/images/en/thumbs/magus_phase.0fbc5935a146c6475d70c069fccd8fcd.128x128.webp",
+      "description": "On Void Sling: Each enemy passed through deals Damage equal to 6% of max Health per stack of Impact Status on the victim to other enemies within 15m.",
+      "wiki_link": "https://wiki.warframe.com/w/Magus"
+    },
+    "secondary_targe": {
+      "url_name": "secondary_targe",
+      "names": {
+        "en": "Secondary Targe",
+        "fr": "Targe Secondaire",
+        "de": "Arkana: Sekundäres Schild",
+        "es": "Secondary Targe",
+        "it": "Secondary Targe",
+        "pt": "Alvo Secundário",
+        "ru": "Secondary Targe",
+        "uk": "Допоміжна Ціль",
+        "pl": "Tarcza Broni Bocznej",
+        "zh-hans": "次要·圆盾",
+        "zh-hant": "次要圓盾",
+        "ko": "Secondary Targe"
+      },
+      "tags": [
+        "rare",
+        "arcane_enhancement"
+      ],
+      "thumb": "items/images/en/thumbs/secondary_targe.c3d3a9fa127a38da59322852123d786a.128x128.webp",
+      "description": "On Shield Break:\nFor 3s, Weak Point kills restore +48% of max Shields.",
+      "wiki_link": "https://wiki.warframe.com/w/Secondary"
+    },
+    "sensate_rounds": {
+      "url_name": "sensate_rounds",
+      "names": {
+        "en": "Sensate Rounds",
+        "fr": "Balles Sensorielles",
+        "de": "Erfassende Geschosse",
+        "es": "Municiones Sensoriales",
+        "it": "Sensate Rounds",
+        "pt": "Sensate Rounds",
+        "ru": "Sensate Rounds",
+        "uk": "Усвідомлені Набої",
+        "pl": "Świadome Pociski",
+        "zh-hans": "感知弹壳",
+        "zh-hant": "感智彈頭",
+        "ko": "센세이트 라운즈"
+      },
+      "tags": [
+        "mod",
+        "uncommon",
+        "primary",
+        "rifle"
+      ],
+      "thumb": "items/images/en/thumbs/sensate_rounds.381360652da05024f9728d28635901ec.128x128.webp",
+      "description": "+90% <DT_SENTIENT_COLOR>Tau Damage",
+      "wiki_link": "https://wiki.warframe.com/w/Sensate_Rounds"
+    },
+    "sensate_shell": {
+      "url_name": "sensate_shell",
+      "names": {
+        "en": "Sensate Shell",
+        "fr": "Cartouche Sensorielle",
+        "de": "Erfassende Hülle",
+        "es": "Cartucho Sensorial",
+        "it": "Sensate Shell",
+        "pt": "Sensate Shell",
+        "ru": "Sensate Shell",
+        "uk": "Усвідомлені Патрони",
+        "pl": "Świadoma Loftka",
+        "zh-hans": "感知弹头",
+        "zh-hant": "感智彈丸",
+        "ko": "센세이트 쉘"
+      },
+      "tags": [
+        "mod",
+        "uncommon",
+        "primary",
+        "shotgun"
+      ],
+      "thumb": "items/images/en/thumbs/sensate_shell.381360652da05024f9728d28635901ec.128x128.webp",
+      "description": "+90% <DT_SENTIENT_COLOR>Tau Damage",
+      "wiki_link": "https://wiki.warframe.com/w/Sensate_Shell"
+    },
+    "sensate_shot": {
+      "url_name": "sensate_shot",
+      "names": {
+        "en": "Sensate Shot",
+        "fr": "Tir Sensoriel",
+        "de": "Erfassender Schuss",
+        "es": "Disparo Sensorial",
+        "it": "Sensate Shot",
+        "pt": "Sensate Shot",
+        "ru": "Sensate Shot",
+        "uk": "Усвідомлений Постріл",
+        "pl": "Świadomy Strzał",
+        "zh-hans": "感知射击",
+        "zh-hant": "感智射擊",
+        "ko": "센세이트 샷"
+      },
+      "tags": [
+        "mod",
+        "uncommon",
+        "secondary",
+        "pistol"
+      ],
+      "thumb": "items/images/en/thumbs/sensate_shot.381360652da05024f9728d28635901ec.128x128.webp",
+      "description": "+90% <DT_SENTIENT_COLOR>Tau Damage",
+      "wiki_link": "https://wiki.warframe.com/w/Sensate_Shot"
+    },
+    "rakhalis_charge": {
+      "url_name": "rakhalis_charge",
+      "names": {
+        "en": "Rakhali's Charge",
+        "fr": "Charge De Rakhali",
+        "de": "Rakhalis Ansturm",
+        "es": "Carga De Rakhali",
+        "it": "Rakhali's Charge",
+        "pt": "Investida De Rakhali",
+        "ru": "Rakhali's Charge",
+        "uk": "Галоп Рахалі",
+        "pl": "Szarża Rakhali",
+        "zh-hans": "拉卡里的冲锋",
+        "zh-hant": "Rakhali 的衝鋒",
+        "ko": "라칼리 차지"
+      },
+      "tags": [
+        "augment",
+        "mod",
+        "dagath",
+        "warframe",
+        "rare"
+      ],
+      "thumb": "items/images/en/thumbs/rakhalis_charge.aa6b7fff36207f550333d67d3619fce4.128x128.webp",
+      "description": "Rakhali's Cavalry Augment: Dagath mounts her warhorse Rakhali. Trampling foes or Secondary kills while mounted increase Max Health by 15% and add 0.5% Life Steal for Dagath and her allies for 30s."
+    },
+    "redline_barrage": {
+      "url_name": "redline_barrage",
+      "names": {
+        "en": "Redline Barrage",
+        "fr": "Barrage Hors Limites",
+        "de": "Grenzwert-Sperrfeuer",
+        "es": "Descarga Máxima",
+        "it": "Redline Barrage",
+        "pt": "Barragem Máxima",
+        "ru": "Redline Barrage",
+        "uk": "Залп Надпотужності",
+        "pl": "Rozkręcony Ostrzał",
+        "zh-hans": "赤限弹幕",
+        "zh-hant": "赤限彈幕",
+        "ko": "레드라인 배러지"
+      },
+      "tags": [
+        "augment",
+        "mod",
+        "gauss",
+        "warframe",
+        "rare"
+      ],
+      "thumb": "items/images/en/thumbs/redline_barrage.9b9cd5db2b5d4c7e3c097b36d55a4a63.128x128.webp",
+      "description": "Redline Augment: Accumulate up to 35 energy bolts, 1/s and 2 per enemy run over. TAP to launch a quarter of bolts at enemies. HOLD to launch them all, ending Redline.",
+      "wiki_link": "https://wiki.warframe.com/w/Redline"
+    },
+    "undying_rampage": {
+      "url_name": "undying_rampage",
+      "names": {
+        "en": "Undying Rampage",
+        "fr": "Ravage Immortel",
+        "de": "Untoter Amok",
+        "es": "Furia Inmortal",
+        "it": "Undying Rampage",
+        "pt": "Fúria Imortal",
+        "ru": "Undying Rampage",
+        "uk": "Лють Невмирущого",
+        "pl": "Nieśmiertelny Szał",
+        "zh-hans": "不朽狂暴",
+        "zh-hant": "不死狂暴",
+        "ko": "언다잉 램페이지"
+      },
+      "tags": [
+        "augment",
+        "mod",
+        "warframe",
+        "rare",
+        "inaros"
+      ],
+      "thumb": "items/images/en/thumbs/undying_rampage.24e8e9017b0a38a357798484163f8d05.128x128.webp",
+      "description": "Passive Augment: on Melee Kill, Inaros sacrifices 2% Max Health to gain 20% Melee Damage. On Bleedout, the revive meter is refilled by the amount of Health sacrificed."
+    },
+    "blazing_glory": {
+      "url_name": "blazing_glory",
+      "names": {
+        "en": "Blazing Glory",
+        "fr": "Gloire Flamboyante",
+        "de": "Lodernder Ruhm",
+        "es": "Gloria Flameante",
+        "it": "Blazing Glory",
+        "pt": "Glória Flamejante",
+        "ru": "Blazing Glory",
+        "uk": "Вогненна Слава",
+        "pl": "Płonąca Chwała",
+        "zh-hans": "炽烈荣耀",
+        "zh-hant": "熾烈榮光",
+        "ko": "블레이징 글로리"
+      },
+      "tags": [
+        "augment",
+        "warframe",
+        "mod",
+        "jade",
+        "rare"
+      ],
+      "thumb": "items/images/en/thumbs/blazing_glory.39a56d8d796556a4b75f2f482cd5459b.128x128.webp",
+      "description": "Glory On High Augment: Glory on High kills add 10% Melee Heat Damage for 25s after Glory ends, using Melee ends it immediately. While Blazing Glory is active Melee kills while buffed increase Glory's Fire Rate by 10%."
+    },
+    "sensate_strike": {
+      "url_name": "sensate_strike",
+      "names": {
+        "en": "Sensate Strike",
+        "fr": "Frappe Sensorielle",
+        "de": "Erfassender Schlag",
+        "es": "Golpe Sensorial",
+        "it": "Sensate Strike",
+        "pt": "Sensate Strike",
+        "ru": "Sensate Strike",
+        "uk": "Усвідомлений Удар",
+        "pl": "Świadomy Cios",
+        "zh-hans": "感知打击",
+        "zh-hant": "感智打擊",
+        "ko": "센세이트 스트라이크"
+      },
+      "tags": [
+        "mod",
+        "uncommon",
+        "melee"
+      ],
+      "thumb": "items/images/en/thumbs/sensate_strike.381360652da05024f9728d28635901ec.128x128.webp",
+      "description": "+90% <DT_SENTIENT_COLOR>Tau Damage",
+      "wiki_link": "https://wiki.warframe.com/w/Sensate_Strike"
+    },
+    "sensate_claws": {
+      "url_name": "sensate_claws",
+      "names": {
+        "en": "Sensate Claws",
+        "fr": "Griffes Sensorielles",
+        "de": "Erfassend Klauen",
+        "es": "Garras Sensoriales",
+        "it": "Sensate Claws",
+        "pt": "Sensate Claws",
+        "ru": "Sensate Claws",
+        "uk": "Усвідомлені Пазурі",
+        "pl": "Świadome Szpony",
+        "zh-hans": "感知之爪",
+        "zh-hant": "感智爪子",
+        "ko": "센세이트 클로"
+      },
+      "tags": [
+        "mod",
+        "rare",
+        "melee",
+        "claws"
+      ],
+      "thumb": "items/images/en/thumbs/sensate_claws.381360652da05024f9728d28635901ec.128x128.webp",
+      "description": "+90% <DT_SENTIENT_COLOR>Tau Damage",
+      "wiki_link": "https://wiki.warframe.com/w/Sensate_Claws"
+    },
+    "sensate_edge": {
+      "url_name": "sensate_edge",
+      "names": {
+        "en": "Sensate Edge",
+        "fr": "Fil Sensoriel",
+        "de": "Erfassende Klinge",
+        "es": "Filo Sensorial",
+        "it": "Sensate Edge",
+        "pt": "Sensate Edge",
+        "ru": "Sensate Edge",
+        "uk": "Усвідомлене Вістря",
+        "pl": "Świadome Ostrze",
+        "zh-hans": "感知边缘",
+        "zh-hant": "感智刀鋒",
+        "ko": "센세이트 엣지"
+      },
+      "tags": [
+        "archwing",
+        "melee",
+        "uncommon",
+        "mod",
+        "archmelee"
+      ],
+      "thumb": "items/images/en/thumbs/sensate_edge.7ab21f631352bba9a1a2695e09689037.128x128.webp",
+      "description": "+120% <DT_SENTIENT_COLOR>Tau Damage"
+    },
+    "sensate_barrel": {
+      "url_name": "sensate_barrel",
+      "names": {
+        "en": "Sensate Barrel",
+        "fr": "Canon Sensoriel",
+        "de": "Erfassender Lauf",
+        "es": "Cañón Sensorial",
+        "it": "Sensate Barrel",
+        "pt": "Sensate Barrel",
+        "ru": "Sensate Barrel",
+        "uk": "Усвідомлений Ствол",
+        "pl": "Świadoma Lufa",
+        "zh-hans": "感知枪管",
+        "zh-hant": "感智槍管",
+        "ko": "센세이트 배럴"
+      },
+      "tags": [
+        "archwing",
+        "primary",
+        "uncommon",
+        "mod",
+        "archgun"
+      ],
+      "thumb": "items/images/en/thumbs/sensate_barrel.47647dd29b6af999ef36e64cf89fc8ee.128x128.webp",
+      "description": "+120% <DT_SENTIENT_COLOR>Tau Damage"
+    },
+    "regenerating_vitality": {
+      "url_name": "regenerating_vitality",
+      "names": {
+        "en": "Regenerating Vitality",
+        "fr": "Régénération Vitale",
+        "de": "Regenerierende Vitalität",
+        "es": "Vitalidad Regeneradora",
+        "it": "Regenerating Vitality",
+        "pt": "Regenerating Vitality",
+        "ru": "Regenerating Vitality",
+        "uk": "Відновна Життєвість",
+        "pl": "Ożywiająca Witalność",
+        "zh-hans": "再生生命力",
+        "zh-hant": "再生生命力",
+        "ko": "리제네레이팅 바이탈리티"
+      },
+      "tags": [
+        "mod",
+        "uncommon",
+        "warframe"
+      ],
+      "thumb": "items/images/en/thumbs/regenerating_vitality.e81ab2d08e3581be4279e8073115ae66.128x128.webp",
+      "description": "+75% Health\n+25 Health Regen/s"
+    },
+    "evasive_recovery": {
+      "url_name": "evasive_recovery",
+      "names": {
+        "en": "Evasive Recovery",
+        "fr": "Récupération Évasive",
+        "de": "Ausweichende Erholung",
+        "es": "Recuperación Evasiva",
+        "it": "Evasive Recovery",
+        "pt": "Evasive Recovery",
+        "ru": "Evasive Recovery",
+        "uk": "Ухильне Відновлення",
+        "pl": "Regeneracyjny Unik",
+        "zh-hans": "回避恢复",
+        "zh-hant": "閃避恢復",
+        "ko": "이베이시브 리커버리"
+      },
+      "tags": [
+        "mod",
+        "uncommon",
+        "warframe"
+      ],
+      "thumb": "items/images/en/thumbs/evasive_recovery.07563795c8ce48940b3b9c37e839a1d2.128x128.webp",
+      "description": "+450 Armor and +30 Health Regen for 5s after parkour move"
+    },
+    "essence_siphon": {
+      "url_name": "essence_siphon",
+      "names": {
+        "en": "Essence Siphon",
+        "fr": "Siphon À Essence",
+        "de": "Essenzsiphon",
+        "es": "Sifón De Esencia",
+        "it": "Essence Siphon",
+        "pt": "Essence Siphon",
+        "ru": "Essence Siphon",
+        "uk": "Виснажувач Есенції",
+        "pl": "Syfon Esencji",
+        "zh-hans": "精华虹吸",
+        "zh-hant": "精華虹吸",
+        "ko": "에센스 사이펀"
+      },
+      "tags": [
+        "mod",
+        "common",
+        "parazon"
+      ],
+      "thumb": "items/images/en/thumbs/essence_siphon.21c506dc041bf0daecd4090c48699371.128x128.webp",
+      "description": "Eximus Mercy Kills refill Primary and Secondary magazines with randomly selected Elemental Ammo for 10s.",
+      "wiki_link": "https://wiki.warframe.com/w/Essence"
+    },
+    "detonation_injector": {
+      "url_name": "detonation_injector",
+      "names": {
+        "en": "Detonation Injector",
+        "fr": "Injecteur De Détonation",
+        "de": "Detonation-Injektor",
+        "es": "Inyector De Detonación",
+        "it": "Detonation Injector",
+        "pt": "Detonation Injector",
+        "ru": "Detonation Injector",
+        "uk": "Вибуховий Упорскувач",
+        "pl": "Wybuchowa Iniekcja",
+        "zh-hans": "爆震喷射器",
+        "zh-hant": "引爆注射器",
+        "ko": "데토네이션 인젝터"
+      },
+      "tags": [
+        "mod",
+        "common",
+        "parazon"
+      ],
+      "thumb": "items/images/en/thumbs/detonation_injector.4737cc064e746355e06621fcabb0678e.128x128.webp",
+      "description": "Enemies dispatched with Mercy Kills explode in a 9m radius for 45% of their remaining health dealing Blast Damage."
+    },
+    "elemental_focus": {
+      "url_name": "elemental_focus",
+      "names": {
+        "en": "Elemental Focus",
+        "fr": "Focus Élémentaire",
+        "de": "Elementarer Fokus",
+        "es": "Enfoque Elemental",
+        "it": "Elemental Focus",
+        "pt": "Elemental Focus",
+        "ru": "Elemental Focus",
+        "uk": "Стихийний Фокус",
+        "pl": "Żywiołowe Skupienie",
+        "zh-hans": "元素专精",
+        "zh-hant": "元素聚焦",
+        "ko": "엘리멘탈 포커스"
+      },
+      "tags": [
+        "mod",
+        "uncommon",
+        "aura"
+      ],
+      "thumb": "items/images/en/thumbs/elemental_focus.4fd3542c87185b8ca3aa98aed8a49ace.128x128.webp",
+      "description": "Squad Receives +12% Status Chance",
+      "wiki_link": "https://wiki.warframe.com/w/Elemental"
+    },
+    "sentient_training": {
+      "url_name": "sentient_training",
+      "names": {
+        "en": "Sentient Training",
+        "fr": "Formation Sentient",
+        "de": "Sentient Training",
+        "es": "Entrenamiento Consciente",
+        "it": "Sentient Training",
+        "pt": "Sentient Training",
+        "ru": "Sentient Training",
+        "uk": "Тренування Свідомого",
+        "pl": "Trening Świadomych",
+        "zh-hans": "Sentient 训练",
+        "zh-hant": "Sentient 訓練",
+        "ko": "센티언트 트레이닝"
+      },
+      "tags": [
+        "mod",
+        "uncommon",
+        "aura"
+      ],
+      "thumb": "items/images/en/thumbs/sentient_training.a2398ed07df9b6a790de967a6d9b1483.128x128.webp",
+      "description": "Squad Receives +60% Overshield Capacity",
+      "wiki_link": "https://wiki.warframe.com/w/Sentient"
+    },
+    "focus_fire": {
+      "url_name": "focus_fire",
+      "names": {
+        "en": "Focus Fire",
+        "fr": "Feu Concentré",
+        "de": "Fokus-Feuer",
+        "es": "Fuego Concentrado",
+        "it": "Focus Fire",
+        "pt": "Focus Fire",
+        "ru": "Focus Fire",
+        "uk": "Зосереджена Стрільба",
+        "pl": "Skupiony Ogień",
+        "zh-hans": "集中火力",
+        "zh-hant": "集中火力",
+        "ko": "포커스 파이어"
+      },
+      "tags": [
+        "mod",
+        "rare",
+        "primary",
+        "rifle"
+      ],
+      "thumb": "items/images/en/thumbs/focus_fire.ced61c8743755d0d15b995b3be482ac5.128x128.webp",
+      "description": "+180% Weak Point Damage\n+60% Electricity",
+      "wiki_link": "https://wiki.warframe.com/w/Focus"
+    },
+    "overkill": {
+      "url_name": "overkill",
+      "names": {
+        "en": "Overkill",
+        "fr": "Excès",
+        "de": "Overkill",
+        "es": "Exceso",
+        "it": "Overkill",
+        "pt": "Overkill",
+        "ru": "Overkill",
+        "uk": "Надубивство",
+        "pl": "Przesada",
+        "zh-hans": "致死剂量",
+        "zh-hant": "過度殺戮",
+        "ko": "오버킬"
+      },
+      "tags": [
+        "mod",
+        "rare",
+        "primary",
+        "shotgun"
+      ],
+      "thumb": "items/images/en/thumbs/overkill.160d9fa0694232019d8465acff759711.128x128.webp",
+      "description": "+180% Weak Point Damage\n+60% Toxin"
+    },
+    "crack_shot": {
+      "url_name": "crack_shot",
+      "names": {
+        "en": "Crack Shot",
+        "fr": "Tir Parfait",
+        "de": "Meisterschütze",
+        "es": "Disparo Certero",
+        "it": "Crack Shot",
+        "pt": "Crack Shot",
+        "ru": "Crack Shot",
+        "uk": "Трощильний Постріл",
+        "pl": "Niezawodna Celność",
+        "zh-hans": "精准射手",
+        "zh-hant": "神準射擊",
+        "ko": "크랙 샷"
+      },
+      "tags": [
+        "mod",
+        "rare",
+        "secondary",
+        "pistol"
+      ],
+      "thumb": "items/images/en/thumbs/crack_shot.b6e4bbd34f8f1413f5d165969abad230.128x128.webp",
+      "description": "+180% Weak Point Damage\n+60% Cold"
+    },
+    "exploitation": {
+      "url_name": "exploitation",
+      "names": {
+        "en": "Exploitation",
+        "fr": "Exploitation",
+        "de": "Ausbeutung",
+        "es": "Explotación",
+        "it": "Exploitation",
+        "pt": "Exploitation",
+        "ru": "Exploitation",
+        "uk": "Експлуатація",
+        "pl": "Wyzysk",
+        "zh-hans": "乘虚而入",
+        "zh-hant": "趁虛而入",
+        "ko": "익스플로이테이션"
+      },
+      "tags": [
+        "mod",
+        "rare",
+        "primary",
+        "rifle"
+      ],
+      "thumb": "items/images/en/thumbs/exploitation.288ede97aec5891536e4e484f4f9aac6.128x128.webp",
+      "description": "+300% Weakpoint Damage to enemies open to Mercy Kills"
+    },
+    "point_attraction": {
+      "url_name": "point_attraction",
+      "names": {
+        "en": "Point Attraction",
+        "fr": "Point D'Attraction",
+        "de": "Punktattraktion",
+        "es": "Atracción Focalizada",
+        "it": "Point Attraction",
+        "pt": "Point Attraction",
+        "ru": "Point Attraction",
+        "uk": "Точкова Пристрасть",
+        "pl": "Skupiony Atraktor",
+        "zh-hans": "弱点吸引",
+        "zh-hant": "定點吸引",
+        "ko": "포인트 어트랙션"
+      },
+      "tags": [
+        "mod",
+        "rare",
+        "primary",
+        "shotgun"
+      ],
+      "thumb": "items/images/en/thumbs/point_attraction.a88900a873b83b6016f23c10da6644e3.128x128.webp",
+      "description": "Weak Point hits apply Void Status effect with a duration of 2 sec."
+    },
+    "death_sender": {
+      "url_name": "death_sender",
+      "names": {
+        "en": "Death Sender",
+        "fr": "Mort Sans Crédit",
+        "de": "Todessender",
+        "es": "Mensajero De La Muerte",
+        "it": "Death Sender",
+        "pt": "Death Sender",
+        "ru": "Death Sender",
+        "uk": "Смертеніс",
+        "pl": "Siewca Śmierci",
+        "zh-hans": "死亡使者",
+        "zh-hant": "死亡使者",
+        "ko": "데스 센더"
+      },
+      "tags": [
+        "mod",
+        "rare",
+        "primary",
+        "shotgun"
+      ],
+      "thumb": "items/images/en/thumbs/death_sender.8b8e60580b2a4a30c3772a95d063a34d.128x128.webp",
+      "description": "+300% Weakpoint Damage to enemies open to Mercy Kills",
+      "wiki_link": "https://wiki.warframe.com/w/Death"
+    },
+    "final_mercy": {
+      "url_name": "final_mercy",
+      "names": {
+        "en": "Final Mercy",
+        "fr": "Miséricorde Finale",
+        "de": "Letzte Gnade",
+        "es": "Misericordia Final",
+        "it": "Final Mercy",
+        "pt": "Final Mercy",
+        "ru": "Final Mercy",
+        "uk": "Остання Милість",
+        "pl": "Ostatnia Łaska",
+        "zh-hans": "最终怜悯",
+        "zh-hant": "最終慈悲",
+        "ko": "파이널 머시"
+      },
+      "tags": [
+        "mod",
+        "rare",
+        "secondary",
+        "pistol"
+      ],
+      "thumb": "items/images/en/thumbs/final_mercy.3cb932ce5a83b0205008163a400fdba0.128x128.webp",
+      "description": "+300% Weakpoint Damage to enemies open to Mercy Kills"
+    },
+    "caustic_trigger": {
+      "url_name": "caustic_trigger",
+      "names": {
+        "en": "Caustic Trigger",
+        "fr": "Détente Caustique",
+        "de": "Ätzender Auslöser",
+        "es": "Gatillo Cáustico",
+        "it": "Caustic Trigger",
+        "pt": "Caustic Trigger",
+        "ru": "Caustic Trigger",
+        "uk": "Їдкий Гачок",
+        "pl": "Żrący Spust",
+        "zh-hans": "腐蚀扳机",
+        "zh-hant": "腐蝕扳機",
+        "ko": "코스틱 트리거"
+      },
+      "tags": [
+        "mod",
+        "rare",
+        "primary",
+        "rifle"
+      ],
+      "thumb": "items/images/en/thumbs/caustic_trigger.e0aa0a2c2acc71f28522219bf023d883.128x128.webp",
+      "description": "+60% Corrosive\n+40% Fire Rate"
+    },
+    "caustic_ravage": {
+      "url_name": "caustic_ravage",
+      "names": {
+        "en": "Caustic Ravage",
+        "fr": "Ravage Caustique",
+        "de": "Ätzende Verwüstung",
+        "es": "Estrago Cáustico",
+        "it": "Caustic Ravage",
+        "pt": "Caustic Ravage",
+        "ru": "Caustic Ravage",
+        "uk": "Їдке Спустошення",
+        "pl": "Żrące Spustoszenie",
+        "zh-hans": "腐蚀破灭",
+        "zh-hant": "腐蝕肆虐",
+        "ko": "코스틱 래비지"
+      },
+      "tags": [
+        "mod",
+        "rare",
+        "primary",
+        "shotgun"
+      ],
+      "thumb": "items/images/en/thumbs/caustic_ravage.39acbdc233a0616380583dbf06c23524.128x128.webp",
+      "description": "+60% Corrosive\n+40% Critical Damage"
+    },
+    "caustic_scope": {
+      "url_name": "caustic_scope",
+      "names": {
+        "en": "Caustic Scope",
+        "fr": "Visée Caustique",
+        "de": "Ätzender Umfang",
+        "es": "Mira Cáustica",
+        "it": "Caustic Scope",
+        "pt": "Caustic Scope",
+        "ru": "Caustic Scope",
+        "uk": "Їдкий Приціл",
+        "pl": "Żrąca Luneta",
+        "zh-hans": "腐蚀瞄具",
+        "zh-hant": "腐蝕瞄具",
+        "ko": "코스틱 스코프"
+      },
+      "tags": [
+        "mod",
+        "rare",
+        "secondary",
+        "pistol"
+      ],
+      "thumb": "items/images/en/thumbs/caustic_scope.28b6dee97e777b42500e7f26cd039d4c.128x128.webp",
+      "description": "+60% Corrosive\n+40% Critical Chance"
+    },
+    "caustic_reach": {
+      "url_name": "caustic_reach",
+      "names": {
+        "en": "Caustic Reach",
+        "fr": "Portée Caustique",
+        "de": "Ätzende Reichweite",
+        "es": "Alcance Cáustico",
+        "it": "Caustic Reach",
+        "pt": "Caustic Reach",
+        "ru": "Caustic Reach",
+        "uk": "Їдкий Замах",
+        "pl": "Żrący Zasięg",
+        "zh-hans": "腐蚀剑风",
+        "zh-hant": "腐蝕劍風",
+        "ko": "코스틱 리치"
+      },
+      "tags": [
+        "mod",
+        "rare",
+        "melee"
+      ],
+      "thumb": "items/images/en/thumbs/caustic_reach.90d81c088d15d7749cd09aa8c0019d1c.128x128.webp",
+      "description": "+60% Corrosive\n+1 Range"
+    },
+    "caustic_furor": {
+      "url_name": "caustic_furor",
+      "names": {
+        "en": "Caustic Furor",
+        "fr": "Fureur Caustique",
+        "de": "Ätzender Furor",
+        "es": "Furor Cáustico",
+        "it": "Caustic Furor",
+        "pt": "Caustic Furor",
+        "ru": "Caustic Furor",
+        "uk": "Їдке Шаленство",
+        "pl": "Żrący Furor",
+        "zh-hans": "腐蚀狂怒",
+        "zh-hant": "腐蝕狂怒",
+        "ko": "코스틱 퓨러"
+      },
+      "tags": [
+        "mod",
+        "rare",
+        "melee",
+        "claws"
+      ],
+      "thumb": "items/images/en/thumbs/caustic_furor.6641079fea5fb7f593e6ee6788efc90c.128x128.webp",
+      "description": "+60% Corrosive\n+10% Attack Speed"
+    },
+    "caustic_edge": {
+      "url_name": "caustic_edge",
+      "names": {
+        "en": "Caustic Edge",
+        "fr": "Tranchant Caustique",
+        "de": "Ätzende Kante",
+        "es": "Filo Cáustico",
+        "it": "Caustic Edge",
+        "pt": "Caustic Edge",
+        "ru": "Caustic Edge",
+        "uk": "Їдке Вістря",
+        "pl": "Żrąca Krawędź",
+        "zh-hans": "腐蚀刃缘",
+        "zh-hant": "腐蝕鋒刃",
+        "ko": "코스틱 엣지"
+      },
+      "tags": [
+        "melee",
+        "rare",
+        "archwing",
+        "mod",
+        "archmelee"
+      ],
+      "thumb": "items/images/en/thumbs/caustic_edge.525a431b2fc299defc0bd2092fd04602.128x128.webp",
+      "description": "+60% Corrosive\n+40% Melee Damage"
+    },
+    "caustic_ammo_chain": {
+      "url_name": "caustic_ammo_chain",
+      "names": {
+        "en": "Caustic Ammo Chain",
+        "fr": "Chaîne De Balles Caustiques",
+        "de": "Ätzende Munitionskette",
+        "es": "Cadena De Munición Cáustica",
+        "it": "Caustic Ammo Chain",
+        "pt": "Caustic Ammo Chain",
+        "ru": "Caustic Ammo Chain",
+        "uk": "Їдка Лента За Лентою",
+        "pl": "Żrąca Taśma Amunicyjna",
+        "zh-hans": "腐蚀弹链",
+        "zh-hant": "腐蝕彈鏈",
+        "ko": "코스틱 애모 체인"
+      },
+      "tags": [
+        "primary",
+        "rare",
+        "archwing",
+        "mod",
+        "archgun"
+      ],
+      "thumb": "items/images/en/thumbs/caustic_ammo_chain.aabe4311e89d0cefe013f177b9f5258e.128x128.webp",
+      "description": "+60% Corrosive\n+40% Ammo Maximum"
     }
   }
 }
